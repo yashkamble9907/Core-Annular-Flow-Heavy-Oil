@@ -1,0 +1,16 @@
+Base case: D = 25.4 mm, mu_o = 1000 cP, mu_w = 1 cP, eta = 0.9
+Oil flow rate                       : 0.50 L/min
+Required water flow rate            : 0.059 L/min  (water cut 10.5 %)
+Pressure gradient, oil alone        : 816 Pa/m
+Pressure gradient, core-annular flow: 2.6 Pa/m
+Reduction factor G0/G               : 308x
+Pumping power saving factor         : 276x
+Holdup ratio h                      : 2.004
+Numerical vs analytical max error   : 0.0000 % (400 radial cells)
+
+Optimum core ratio and maximum reduction factor:
+       m   eta_opt     max G0/G   water cut at opt %
+      10    0.7255          5.3                29.89
+     100    0.7089         50.3                33.00
+    1000    0.7073        500.3                33.30
+   10000    0.7071      5,000.3                33.33
